@@ -38,6 +38,9 @@
         <!-- Session 7 -->
         <module>exceptions</module>
         <module>statics</module>
+        <!-- Session 8 -->
+        <module>object-contract</module>
+        <module>records</module>
     </modules>
 
     <properties>
