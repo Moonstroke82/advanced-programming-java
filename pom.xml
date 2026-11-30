@@ -35,6 +35,9 @@
         <!-- Session 6 -->
         <module>generics</module>
         <module>functional</module>
+        <!-- Session 7 -->
+        <module>exceptions</module>
+        <module>statics</module>
     </modules>
 
     <properties>
