@@ -23,6 +23,9 @@
         <!-- Session 2 -->
         <module>tdd</module>
         <module>classes</module>
+        <!-- Session 3 -->
+        <module>visibility</module>
+        <module>interfaces</module>
     </modules>
 
     <properties>
