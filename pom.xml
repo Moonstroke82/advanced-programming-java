@@ -32,6 +32,9 @@
         <!-- Session 5 -->
         <module>associations</module>
         <module>enums</module>
+        <!-- Session 6 -->
+        <module>generics</module>
+        <module>functional</module>
     </modules>
 
     <properties>
