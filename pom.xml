@@ -41,6 +41,9 @@
         <!-- Session 8 -->
         <module>object-contract</module>
         <module>records</module>
+        <!-- Session 9 -->
+        <module>polymorphism</module>
+        <module>exam-practice</module>
     </modules>
 
     <properties>
