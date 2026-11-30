@@ -17,6 +17,9 @@
     <!-- One module per topic. New modules are added during the semester. -->
     <modules>
         <module>setup-check</module>
+        <!-- Session 1 -->
+        <module>basics</module>
+        <module>datatypes</module>
     </modules>
 
     <properties>
