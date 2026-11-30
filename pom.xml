@@ -20,6 +20,9 @@
         <!-- Session 1 -->
         <module>basics</module>
         <module>datatypes</module>
+        <!-- Session 2 -->
+        <module>tdd</module>
+        <module>classes</module>
     </modules>
 
     <properties>
