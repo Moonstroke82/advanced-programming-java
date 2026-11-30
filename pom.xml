@@ -29,6 +29,9 @@
         <!-- Session 4 -->
         <module>collections</module>
         <module>controlflow</module>
+        <!-- Session 5 -->
+        <module>associations</module>
+        <module>enums</module>
     </modules>
 
     <properties>
